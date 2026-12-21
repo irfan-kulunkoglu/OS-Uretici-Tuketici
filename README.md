@@ -146,3 +146,22 @@ docs/REPORT.pdf     teknik rapor
 Kod POSIX için yazılmıştır ve Linux'ta derlenip çalıştırılmalıdır. Windows'ta MinGW-w64
 (winpthreads) ile de derlenebilir. Ancak Windows'ta zamanlayıcı çözünürlüğü yaklaşık 15 ms
 olduğundan 2–10 ms'lik aralıklar uzar. Bu nedenle rapordaki ölçümler Linux'ta alınmalıdır.
+
+## Deney Sonuçlarının Kısa Özeti
+
+Aşağıdaki özet `sonuclar/ozet.csv` dosyasındaki 60 saniyelik Linux ölçümlerinden alınmıştır:
+
+| Deney | Süre (sn) | Verim (öğe/sn) | Ort. Kilit Bekleme (ms) | Çekişme (%) | Bloke (%) | CPU (%) | Kilitlenme | Ort. Tespit (ms) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `deney1` (Düşük yük) | 60.06 | 194.71 | 0.760 | 8.43 | 0.64 | 1.81 | 0 | – |
+| `deney2` (Yüksek yük) | 60.05 | 955.74 | 0.968 | 28.85 | 2.68 | 9.41 | 0 | – |
+| `deney3` (Kilitlenme) | 60.08 | 10.24 | 242.026 | 99.75 | 97.01 | 2.45 | 595 | 93.1 |
+| `deney4` (Darboğaz) | 60.05 | 79.48 | 0.749 | 2.48 | 65.59 | 2.49 | 0 | – |
+| `deney5` (Döngüsel bağımlılık) | 60.12 | 140.12 | 0.441 | 1.36 | 71.19 | 2.68 | 0 | – |
+
+Kısa değerlendirme:
+* **Düşük vs. yüksek yük (`deney1`–`deney2`):** İş parçacığı sayısı 4'ten 20'ye çıktığında tüketim verimi yaklaşık 4.9 kat artarken (194.71 → 955.74 öğe/sn) kilit çekişmesi %8.43'ten %28.85'e, CPU kullanımı ise %1.81'den %9.41'e yükselmiştir.
+* **Kilitlenme senaryosu (`deney3`):** Zıt sırada kilit alan tüketiciler nedeniyle 60 saniyede 595 kilitlenme oluşmuş, izleyici bunları ortalama 93.1 ms içinde tespit edip çözmüştür. Bu çekişme (%99.75) verimi 10.24 öğe/sn seviyesine düşürmüştür.
+* **Darboğaz ve döngüsel hat (`deney4`–`deney5`):** Üreticilerin tüketicilere göre yavaş kaldığı durumlarda iş parçacıkları zamanın büyük kısmını boş tampon bekleyerek geçirmiş (%65.59 ve %71.19 bloke), ancak `deney5`'te çıkış tüketicileri sayesinde kilitlenme oluşmamıştır (`deney5` için sistemden çıkış verimi 19.91 öğe/sn'dir).
+* Tüm deneylerde düşürülen öğe sayısı `0`'dır (`dusurulen = 0`).
+
