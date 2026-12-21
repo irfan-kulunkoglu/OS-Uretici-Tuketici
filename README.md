@@ -165,3 +165,24 @@ Kısa değerlendirme:
 * **Darboğaz ve döngüsel hat (`deney4`–`deney5`):** Üreticilerin tüketicilere göre yavaş kaldığı durumlarda iş parçacıkları zamanın büyük kısmını boş tampon bekleyerek geçirmiş (%65.59 ve %71.19 bloke), ancak `deney5`'te çıkış tüketicileri sayesinde kilitlenme oluşmamıştır (`deney5` için sistemden çıkış verimi 19.91 öğe/sn'dir).
 * Tüm deneylerde düşürülen öğe sayısı `0`'dır (`dusurulen = 0`).
 
+## Gelecekteki Geliştirmeler
+
+Mevcut sistem üretici-tüketici problemini, senkronizasyon mekanizmalarını ve kilitlenme tespitini başarıyla gerçekleştirmektedir. Bununla birlikte sistemin performansını ve güvenilirliğini daha da artırmak amacıyla aşağıdaki geliştirmeler değerlendirilebilir.
+
+### 1. Kilitlenmenin Önlenmesi
+
+Mevcut sistemde kilitlenmeler çalışma sırasında tespit edilmekte ve kurban seçimi yöntemiyle çözülmektedir. Gelecekte, çoklu tüketicilerin tampon kilitlerini her zaman aynı sırada (örneğin alfabetik tampon adına göre) alması sağlanabilir. Böylece döngüsel bekleme koşulunun oluşması engellenerek kilitlenmelerin meydana gelmeden önlenmesi mümkün olabilir.
+
+### 2. Günlükleme Performansının İyileştirilmesi
+
+Mevcut sistemde günlük kayıtları eşzamanlı olarak oluşturulmaktadır. Günlükleme işlemlerinin performansa etkisini azaltmak için kayıtların öncelikle kilitsiz veya uygun senkronizasyonla korunan bir kuyruğa aktarılması, ayrı bir iş parçacığının bu kayıtları dosyaya yazması sağlanabilir. Bu yaklaşım kritik bölgelerde geçirilen süreyi azaltabilir.
+
+### 3. Daha Geniş Deney Ortamları
+
+Performans ölçümleri farklı işlemci, bellek ve işletim sistemi yapılandırmalarında tekrarlanabilir. Ayrıca her deneyin birden fazla kez çalıştırılmasıyla ortalama değerler elde edilerek sistemin farklı donanım koşullarındaki davranışı daha kapsamlı değerlendirilebilir.
+
+### 4. Performans ve Kaynak Kullanımı Optimizasyonu
+
+İş parçacığı sayısı, tampon kapasitesi ve senkronizasyon aralıkları farklı senaryolarda karşılaştırılabilir. Elde edilen metrikler kullanılarak sistemin darboğazları belirlenebilir ve kaynakların daha verimli kullanılması sağlanabilir.
+
+Bu öneriler mevcut sistemin temel çalışma mantığını değiştirmeden değerlendirilebilecek geliştirme alanlarıdır. Özellikle kilitlenmenin önlenmesi ve günlükleme maliyetinin azaltılması, sistemin gelecekteki performans iyileştirmeleri açısından öncelikli konular olarak değerlendirilmektedir.
