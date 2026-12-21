@@ -1,0 +1,24 @@
+// Bekleme grafiği (wait-for graph): ilk tespit edilen kilitlenme anı
+// Görüntülemek için: dot -Tpng sonuclar/deney3.dot -o bekleme_grafigi.png
+digraph bekleme_grafigi {
+  rankdir=LR;
+  node [shape=ellipse, fontname="Helvetica"];
+  "P1" [style=filled, fillcolor="#f4b6b6"];
+  "P2" [style=filled, fillcolor="#f4b6b6"];
+  "P3" [style=filled, fillcolor="#f4b6b6"];
+  "P4" [style=filled, fillcolor="#f4b6b6"];
+  "C1" [style=filled, fillcolor="#f4b6b6"];
+  "C2" [style=filled, fillcolor="#f4b6b6"];
+  "C3" [style=filled, fillcolor="#f4b6b6"];
+  "C4" [style=filled, fillcolor="#f4b6b6"];
+  "C5" [style=filled, fillcolor="#f4b6b6"];
+  "P1" -> "C1" [label="A kilidi"];
+  "P2" -> "C1" [label="A kilidi"];
+  "P3" -> "C2" [label="B kilidi"];
+  "P4" -> "C2" [label="B kilidi"];
+  "C1" -> "C2" [label="B kilidi", color=red, penwidth=2];
+  "C2" -> "C1" [label="A kilidi", color=red, penwidth=2];
+  "C3" -> "C1" [label="A kilidi"];
+  "C4" -> "C1" [label="A kilidi"];
+  "C5" -> "C2" [label="B kilidi"];
+}

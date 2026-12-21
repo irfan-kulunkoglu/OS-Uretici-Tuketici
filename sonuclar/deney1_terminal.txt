@@ -1,0 +1,92 @@
+[    0.002 s] AYAR       Yapılandırma: configs/deney1.txt  (deney: deney1, süre: 60 sn, bekletme: 0 ms)
+[    0.002 s] AYAR       Tamponlar: A[6] 
+[    0.002 s] AYAR         P1     üretici           - -> A    her 10 ms
+[    0.002 s] AYAR         P2     üretici           - -> A    her 10 ms
+[    0.002 s] AYAR         C1     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C2     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR       Tüm olaylar 'sonuclar/deney1.log' dosyasına yazılıyor (ekran düzeyi 1)
+[    0.003 s] IZLEYICI   Kilitlenme izleyicisi başladı (tarama aralığı 50 ms, art arda 2 taramada doğrulama)
+[    0.003 s] BASLADI    Üretici P1: her 10 ms'de bir öğe, çıktı A
+[    0.003 s] BASLADI    Üretici P2: her 10 ms'de bir öğe, çıktı A
+[    0.003 s] BASLADI    Tüketici C1: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C2: girdi A, her öğe için işlem 10 ms
+---- DURUM t=  5.0 s ----------------------------------------------------
+  Tamponlar :  A 1/6 (son 5 sn çekişme %8.2)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 10.0 s ----------------------------------------------------
+  Tamponlar :  A 3/6 (son 5 sn çekişme %11.5)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 15.0 s ----------------------------------------------------
+  Tamponlar :  A 4/6 (son 5 sn çekişme %8.0)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 20.1 s ----------------------------------------------------
+  Tamponlar :  A 4/6 (son 5 sn çekişme %8.1)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 25.1 s ----------------------------------------------------
+  Tamponlar :  A 2/6 (son 5 sn çekişme %9.7)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 30.1 s ----------------------------------------------------
+  Tamponlar :  A 1/6 (son 5 sn çekişme %8.9)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 35.1 s ----------------------------------------------------
+  Tamponlar :  A 3/6 (son 5 sn çekişme %8.3)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 40.1 s ----------------------------------------------------
+  Tamponlar :  A 4/6 (son 5 sn çekişme %9.1)
+  İş parç.  : çalışan 1, uyuyan 3, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 45.1 s ----------------------------------------------------
+  Tamponlar :  A 0/6 (son 5 sn çekişme %5.2)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 50.1 s ----------------------------------------------------
+  Tamponlar :  A 4/6 (son 5 sn çekişme %6.2)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 55.1 s ----------------------------------------------------
+  Tamponlar :  A 1/6 (son 5 sn çekişme %8.6)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 0
+  Kilitlenme: şimdiye dek 0 tespit
+[   60.012 s] SISTEM     Çalışma süresi (60 sn) doldu, iş parçacıkları durduruluyor
+[   60.013 s] BITTI      C1 sonlandı (5847 öğe tüketti, 0 öğe aktardı)
+[   60.015 s] BITTI      Üretici P1 sonlandı (5846 öğe üretti)
+[   60.016 s] BITTI      Üretici P2 sonlandı (5849 öğe üretti)
+[   60.020 s] BITTI      C2 sonlandı (5847 öğe tüketti, 0 öğe aktardı)
+[   60.061 s] IZLEYICI   Kilitlenme izleyicisi sonlandı (0 kilitlenme tespit edildi)
+
+############################## SONUÇ RAPORU ##############################
+ Deney: deney1   Süre: 60.06 sn   İş parçacığı: 4   Tampon: 1
+
+ İş parç. Rol            Üretilen Tüketilen Düşür. İptal  Kilit bkl.  Dolu bkl.   Boş bkl.  Bloke
+                         (eklenen)   (öğe)                    (ms)       (ms)       (ms)     (%)
+ P1       üretici           5846         0      0     0      265.9        0.0        0.0    0.4
+ P2       üretici           5849         0      0     0      419.2        0.0        0.0    0.7
+ C1       tüketici             0      5847      0     0      411.0        0.0       19.9    0.7
+ C2       tüketici             0      5847      0     0      402.6        0.0       17.4    0.7
+
+ Tampon Kapasite  Eklenen Çıkarılan Kalan  En yüksek  Ort. bekleme(ms)  Çekişme(%)
+   A           6    11695     11694     1          6            10.254        8.43
+
+ Performans metrikleri
+   Verim (tüketim)                  :     194.71 öğe/sn  (11694 öğe)
+   Verim (sistemden çıkış)          :     194.71 öğe/sn  (11694 öğe)
+   Üretilen / aktarılan / düşürülen : 11695 / 0 / 0
+   Ort. tamponda bekleme süresi     :     10.254 ms
+   Ort. uçtan uca gecikme           :     20.519 ms
+   Ort. kilit bekleme (çekişmede)   :      0.760 ms  (çekişme oranı %8.43)
+   Ort. bloke süresi / iş parçacığı :      384.0 ms  (çalışma süresinin %0.6'i)
+   CPU kullanımı                    :       1.81 %  (16 çekirdeğe göre %0.11, 1.09 sn CPU)
+   Kilitlenme sayısı                :          0  (kilit sırası: 0, tampon: 0)
+   Kilitlenme sıklığı               :       0.00 / dakika  (ort. tespit 0.0 ms)
+
+ Senkronizasyon doğruluk kontrolü (her tampon için korunum yasası)
+   A: eklenen 11695 = çıkarılan 11694 + kalan 1 ; değer toplamı 58812957 = 58802990 + 9967  -> GEÇTİ
+##########################################################################
+[   60.067 s] SISTEM     Sonuçlar 'sonuclar/ozet.csv' dosyasına eklendi

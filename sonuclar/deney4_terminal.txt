@@ -1,0 +1,132 @@
+[    0.001 s] AYAR       Yapılandırma: configs/deney4.txt  (deney: deney4, süre: 60 sn, bekletme: 0 ms)
+[    0.002 s] AYAR       Tamponlar: A[5] 
+[    0.002 s] AYAR         P1     üretici           - -> A    her 50 ms
+[    0.002 s] AYAR         P2     üretici           - -> A    her 50 ms
+[    0.002 s] AYAR         P3     üretici           - -> A    her 50 ms
+[    0.002 s] AYAR         P4     üretici           - -> A    her 50 ms
+[    0.002 s] AYAR         C1     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C2     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C3     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C4     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C5     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C6     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C7     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C8     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C9     tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR         C10    tüketici          A -> -    her 10 ms
+[    0.002 s] AYAR       Tüm olaylar 'sonuclar/deney4.log' dosyasına yazılıyor (ekran düzeyi 1)
+[    0.002 s] IZLEYICI   Kilitlenme izleyicisi başladı (tarama aralığı 50 ms, art arda 2 taramada doğrulama)
+[    0.002 s] BASLADI    Üretici P1: her 50 ms'de bir öğe, çıktı A
+[    0.002 s] BASLADI    Üretici P2: her 50 ms'de bir öğe, çıktı A
+[    0.002 s] BASLADI    Üretici P3: her 50 ms'de bir öğe, çıktı A
+[    0.002 s] BASLADI    Üretici P4: her 50 ms'de bir öğe, çıktı A
+[    0.002 s] BASLADI    Tüketici C1: girdi A, her öğe için işlem 10 ms
+[    0.002 s] BASLADI    Tüketici C2: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C3: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C4: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C5: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C6: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C7: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C8: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C10: girdi A, her öğe için işlem 10 ms
+[    0.003 s] BASLADI    Tüketici C9: girdi A, her öğe için işlem 10 ms
+---- DURUM t=  5.0 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %10.3)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 10 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 10.0 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %1.5)
+  İş parç.  : çalışan 0, uyuyan 7, bloke 7 -> C1[A boş] C3[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 15.0 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %2.8)
+  İş parç.  : çalışan 0, uyuyan 5, bloke 9 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 20.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %0.4)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 10 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 25.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %3.9)
+  İş parç.  : çalışan 0, uyuyan 7, bloke 7 -> C1[A boş] C2[A boş] C4[A boş] C6[A boş] C7[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 30.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %2.1)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 10 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 35.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %4.2)
+  İş parç.  : çalışan 0, uyuyan 4, bloke 10 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 40.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %1.0)
+  İş parç.  : çalışan 0, uyuyan 6, bloke 8 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C7[A boş] C8[A boş] C9[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 45.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %0.9)
+  İş parç.  : çalışan 0, uyuyan 5, bloke 9 -> C1[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 50.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %1.1)
+  İş parç.  : çalışan 0, uyuyan 5, bloke 9 -> C1[A boş] C2[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+---- DURUM t= 55.1 s ----------------------------------------------------
+  Tamponlar :  A 0/5 (son 5 sn çekişme %0.8)
+  İş parç.  : çalışan 0, uyuyan 5, bloke 9 -> C1[A boş] C3[A boş] C4[A boş] C5[A boş] C6[A boş] C7[A boş] C8[A boş] C9[A boş] C10[A boş]
+  Kilitlenme: şimdiye dek 0 tespit
+[   60.003 s] SISTEM     Çalışma süresi (60 sn) doldu, iş parçacıkları durduruluyor
+[   60.003 s] BITTI      C7 sonlandı (557 öğe tüketti, 0 öğe aktardı)
+[   60.003 s] BITTI      C1 sonlandı (590 öğe tüketti, 0 öğe aktardı)
+[   60.005 s] BITTI      Üretici P4 sonlandı (1193 öğe üretti)
+[   60.005 s] BITTI      C10 sonlandı (369 öğe tüketti, 0 öğe aktardı)
+[   60.005 s] BITTI      C2 sonlandı (495 öğe tüketti, 0 öğe aktardı)
+[   60.005 s] BITTI      C9 sonlandı (424 öğe tüketti, 0 öğe aktardı)
+[   60.006 s] BITTI      C8 sonlandı (533 öğe tüketti, 0 öğe aktardı)
+[   60.006 s] BITTI      C3 sonlandı (407 öğe tüketti, 0 öğe aktardı)
+[   60.006 s] BITTI      C5 sonlandı (535 öğe tüketti, 0 öğe aktardı)
+[   60.006 s] BITTI      C4 sonlandı (468 öğe tüketti, 0 öğe aktardı)
+[   60.006 s] BITTI      C6 sonlandı (395 öğe tüketti, 0 öğe aktardı)
+[   60.022 s] BITTI      Üretici P3 sonlandı (1193 öğe üretti)
+[   60.031 s] BITTI      Üretici P2 sonlandı (1193 öğe üretti)
+[   60.040 s] BITTI      Üretici P1 sonlandı (1194 öğe üretti)
+[   60.052 s] IZLEYICI   Kilitlenme izleyicisi sonlandı (0 kilitlenme tespit edildi)
+
+############################## SONUÇ RAPORU ##############################
+ Deney: deney4   Süre: 60.05 sn   İş parçacığı: 14   Tampon: 1
+
+ İş parç. Rol            Üretilen Tüketilen Düşür. İptal  Kilit bkl.  Dolu bkl.   Boş bkl.  Bloke
+                         (eklenen)   (öğe)                    (ms)       (ms)       (ms)     (%)
+ P1       üretici           1194         0      0     0       10.8        0.0        0.0    0.0
+ P2       üretici           1193         0      0     0       54.3        0.0        0.0    0.1
+ P3       üretici           1193         0      0     0       60.6        0.0        0.0    0.1
+ P4       üretici           1193         0      0     0       26.7        0.0        0.0    0.0
+ C1       tüketici             0       590      0     0        2.5        0.0    53971.9   89.9
+ C2       tüketici             0       495      0     0        7.1        0.0    54940.0   91.5
+ C3       tüketici             0       407      0     0        2.1        0.0    55844.9   93.0
+ C4       tüketici             0       468      0     0        1.8        0.0    55231.2   92.0
+ C5       tüketici             0       535      0     0        3.8        0.0    54522.3   90.8
+ C6       tüketici             0       395      0     0        0.2        0.0    55969.0   93.2
+ C7       tüketici             0       557      0     0        2.8        0.0    54298.2   90.4
+ C8       tüketici             0       533      0     0        3.0        0.0    54555.5   90.9
+ C9       tüketici             0       424      0     0        1.2        0.0    55676.6   92.7
+ C10      tüketici             0       369      0     0        0.5        0.0    56229.9   93.6
+
+ Tampon Kapasite  Eklenen Çıkarılan Kalan  En yüksek  Ort. bekleme(ms)  Çekişme(%)
+   A           5     4773      4773     0          4             0.131        2.48
+
+ Performans metrikleri
+   Verim (tüketim)                  :      79.48 öğe/sn  (4773 öğe)
+   Verim (sistemden çıkış)          :      79.48 öğe/sn  (4773 öğe)
+   Üretilen / aktarılan / düşürülen : 4773 / 0 / 0
+   Ort. tamponda bekleme süresi     :      0.131 ms
+   Ort. uçtan uca gecikme           :     10.358 ms
+   Ort. kilit bekleme (çekişmede)   :      0.749 ms  (çekişme oranı %2.48)
+   Ort. bloke süresi / iş parçacığı :    39386.9 ms  (çalışma süresinin %65.6'i)
+   CPU kullanımı                    :       2.49 %  (16 çekirdeğe göre %0.16, 1.50 sn CPU)
+   Kilitlenme sayısı                :          0  (kilit sırası: 0, tampon: 0)
+   Kilitlenme sıklığı               :       0.00 / dakika  (ort. tespit 0.0 ms)
+
+ Senkronizasyon doğruluk kontrolü (her tampon için korunum yasası)
+   A: eklenen 4773 = çıkarılan 4773 + kalan 0 ; değer toplamı 23713371 = 23713371 + 0  -> GEÇTİ
+##########################################################################
+[   60.056 s] SISTEM     Sonuçlar 'sonuclar/ozet.csv' dosyasına eklendi

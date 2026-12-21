@@ -1,0 +1,18 @@
+// Ödev metnindeki örnek yapılandırma (Bölüm 2.a)
+A[22]   //paylaşılan A tamponunun boyutu
+B[12]   //paylaşılan B tamponunun boyutu
+t:20    //çalışma süresi (sn); uygulama 20 sn sonra sonlanır
+
+P1>A    //kimliği P1 olan üretici A bileşenini üretir
+P2>A
+P3>B    //kimliği P3 olan üretici B bileşenini üretir
+A>C1    //kimliği C1 olan tüketici A bileşenini tüketir
+B>C2
+B>C3>A  //C3, B bileşenini tüketir ve A bileşenini üretir
+
+P1:2    //P1 her 2 ms'de bir bileşen üretir
+P2:3
+P3:2
+C1:2    //C1 her 2 ms'de bir bileşen tüketir
+C2:3
+C3:2

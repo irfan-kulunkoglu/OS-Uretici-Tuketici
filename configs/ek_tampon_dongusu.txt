@@ -1,0 +1,15 @@
+// Ek gösterim: TAMPON KİLİTLENMESİ (mutex değil, dolu tamponlar üzerinden döngü)
+// P1, A'yı doldurur. C1 A'dan alıp B'ye, C2 B'den alıp A'ya aktarır. Sistemden
+// çıkış olmadığı için iki tampon da dolar: C1 elinde öğeyle "B'de yer" bekler,
+// C2 elinde öğeyle "A'da yer" bekler -> döngüsel bekleme (OR modeli kilitlenmesi).
+A[3]
+B[3]
+t:20
+
+P1>A
+A>C1>B
+B>C2>A
+
+P1:5
+C1:10
+C2:10

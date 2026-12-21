@@ -1,0 +1,31 @@
+// Deney 3: Kilitlenme - 4 üretici, 5 tüketici (her biri 10 ms), A[5], B[5]
+//
+// Kilitlenme yapay olarak şöyle oluşturulur: C1 ve C3 önce A'nın sonra B'nin
+// kilidini alır (A&B), C2 ve C5 ise ZIT sırada önce B'nin sonra A'nın kilidini
+// alır (B&A). Biri A'yı, diğeri B'yi tutup ötekini beklerse döngüsel bekleme oluşur.
+// "bekletme:2" ilk kilidi tutarken kritik bölgede 2 ms çalışmayı canlandırır ve
+// kilitlenme penceresini genişletir.
+A[5]
+B[5]
+t:60
+bekletme:2
+
+P1>A
+P2>A
+P3>B
+P4>B
+A&B>C1   // önce A, sonra B kilidi
+B&A>C2   // önce B, sonra A kilidi  (C1 ile zıt sıra)
+A&B>C3
+A>C4     // tek kilitli tüketici (çekişmeden etkilenir, döngüye girmez)
+B&A>C5
+
+P1:10
+P2:10
+P3:10
+P4:10
+C1:10
+C2:10
+C3:10
+C4:10
+C5:10

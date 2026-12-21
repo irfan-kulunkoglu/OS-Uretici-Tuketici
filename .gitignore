@@ -1,0 +1,10 @@
+build/
+bin/
+*.o
+*.d
+*.exe
+gunluk.log
+# Deney günlükleri çok büyük (deney2.log ~21 MB); terminal çıktıları, .dot ve ozet.csv depoda kalır
+sonuclar/*.log
+# SABIS için üretilen zip
+*.zip
