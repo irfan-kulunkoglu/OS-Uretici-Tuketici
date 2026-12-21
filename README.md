@@ -4,6 +4,8 @@ Sakarya Üniversitesi – Bilgisayar Mühendisliği – İşletim Sistemleri 202
 
 **Grup adı:** OS-Uretici-Tuketici
 
+**GitHub deposu:** https://github.com/irfan-kulunkoglu/OS-Uretici-Tuketici
+
 **Grup üyeleri:** Ahmet Efe Topçu (B241210009), İrfan Külünkoğlu (B241210107), İsmet Erdem Alper (B241210105)
 
 **Ders yürütücüsü:** Doç. Dr. Abdullah Sevin
